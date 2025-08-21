@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="programa">
+        <div class="encabezado">
+            <div class="titulo">
+                <div class="titulo-texto">Creación de hojas de vida virtuales</div>
+            </div>
+        </div>
+        <div class="formulario-cont">
+            <div class="formulario">
+                <form action="post">
+                    <div class="input">
+                        <label for="nombre">Nombre completo</label>
+                        <input id="nombre" type="text" required>
+                    </div>
+                    <div class="input">
+                        <label for="correo">Correo Electronico</label>
+                        <input id="correo" type="email" required>
+                    </div>                    
+                    <div class="input">
+                        <label for="Contacto">Numero de contacto</label>
+                        <input id="Contacto" type="number" minlength="11" maxlength="11" required>
+                    </div>
+                    <div class="input">
+                        <label for="iden">Identificación (cc,pasaporte,ti)</label>
+                        <input id="iden" type="number" minlength="10" maxlength="11" required>
+                    </div>
+                    <div class="input">
+                        <label for="Experiencia">Experiencia</label>
+                        <input id="Experiencia" type="text" maxlength="500" required>
+                    </div>
+                    <div class="input">
+                        <label for="Estudios">Estudios</label>
+                        <input id="Estudios" type="text" maxlength="500" required>
+                    </div>
+                    <div class="input">
+                        <label for="Contactos">Contactos</label>
+                        <input id="Contactos" type="text" required>
+                    </div>                                                            
+                    <a target="_blank"><button onclick="obtenerInfo()" class="enviar" type="submit">Enviar</button></a>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    function obtenerInfo(){
+        var nombre = document.getElementById("nombre");
+        var correo = document.getElementById("correo");
+        var Contacto = document.getElementById("Contacto");
+        var iden = document.getElementById("iden");     
+        var Experiencia = document.getElementById("Experiencia");
+        var Estudios = document.getElementById("Estudios");      
+        var Contactos = document.getElementById("Contactos");       
+    }
+</script>
+</html>
